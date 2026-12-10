@@ -1,0 +1,133 @@
+/* CSS for History component */
+.study-history {
+    max-width: 820px;
+    padding: 16px 0 32px;
+    color: #1f2533;
+}
+
+.study-history h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 650;
+}
+
+.study-history header p {
+    margin: 0;
+    color: #565f70;
+}
+
+.study-history__table {
+    margin-top: 24px;
+    overflow-x: auto;
+    border: 1px solid #dce1eb;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.study-history__table:focus-visible {
+    outline: 2px solid #4868ad;
+    outline-offset: 3px;
+}
+
+.study-history table {
+    width: 100%;
+    min-width: 440px;
+    border-collapse: collapse;
+}
+
+.study-history th,
+.study-history td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.study-history thead th {
+    background: #f6f7fb;
+    color: #454e62;
+    font-size: 0.9rem;
+}
+
+.study-history tbody th,
+.study-history tbody td {
+    border-top: 1px solid #e7eaf0;
+}
+
+.study-history time {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.study-history tr > :nth-child(n + 3) {
+    text-align: right;
+}
+
+.study-history tbody td:last-child {
+    color: #233b74;
+    font-weight: 600;
+}
+.study-history {
+    max-width: 820px;
+    padding: 16px 0 32px;
+    color: #1f2533;
+}
+
+.study-history h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 650;
+}
+
+.study-history header p {
+    margin: 0;
+    color: #565f70;
+}
+
+.study-history__table {
+    margin-top: 24px;
+    overflow-x: auto;
+    border: 1px solid #dce1eb;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.study-history__table:focus-visible {
+    outline: 2px solid #4868ad;
+    outline-offset: 3px;
+}
+
+.study-history table {
+    width: 100%;
+    min-width: 440px;
+    border-collapse: collapse;
+}
+
+.study-history th,
+.study-history td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.study-history thead th {
+    background: #f6f7fb;
+    color: #454e62;
+    font-size: 0.9rem;
+}
+
+.study-history tbody th,
+.study-history tbody td {
+    border-top: 1px solid #e7eaf0;
+}
+
+.study-history time {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.study-history tr > :nth-child(n + 3) {
+    text-align: right;
+}
+
+.study-history tbody td:last-child {
+    color: #233b74;
+    font-weight: 600;
+}

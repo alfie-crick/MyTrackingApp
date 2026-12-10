@@ -1,0 +1,38 @@
+﻿@page "/history"
+
+<PageTitle>Study History</PageTitle>
+
+<section class="study-history" aria-labelledby="study-history-title">
+    <header>
+        <h1 id="study-history-title">Study History</h1>
+        <p>See how long your completed tasks took compared with your estimates.</p>
+    </header>
+
+    <div class="study-history__table" tabindex="0" role="region"
+         aria-label="Completed study sessions">
+        <table>
+            <thead>
+                <tr>
+                    <th scope="col">Completed task</th>
+                    <th scope="col">Date</th>
+                    <th scope="col">Estimated</th>
+                    <th scope="col">Actual</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Review C# notes</th>
+                    <td><time datetime="2026-12-09">9 Dec 2026</time></td>
+                    <td><time datetime="PT25M">25 min</time></td>
+                    <td><time datetime="PT30M">30 min</time></td>
+                </tr>
+                <tr>
+                    <th scope="row">Practise SQL joins</th>
+                    <td><time datetime="2026-12-08">8 Dec 2026</time></td>
+                    <td><time datetime="PT40M">40 min</time></td>
+                    <td><time datetime="PT35M">35 min</time></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>

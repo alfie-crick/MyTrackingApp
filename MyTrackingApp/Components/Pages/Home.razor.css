@@ -1,0 +1,85 @@
+/* CSS for Home component */
+.study-home {
+    max-width: 760px;
+    padding: 16px 0 32px;
+    color: #1f2533;
+}
+
+    .study-home h1 {
+        margin: 0 0 6px;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: 650;
+    }
+
+    .study-home header p {
+        margin: 0;
+        color: #565f70;
+    }
+
+.study-home__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 24px 0;
+}
+
+.study-home__stat {
+    padding: 16px 18px;
+    border: 1px solid #dce1eb;
+    border-radius: 10px;
+    background: #f6f7fb;
+}
+
+    .study-home__stat dt {
+        margin-bottom: 6px;
+        color: #565f70;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .study-home__stat dd {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: 650;
+        font-variant-numeric: tabular-nums;
+    }
+
+.study-home__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.study-home .study-home__link {
+    padding: 9px 14px;
+    border: 1px solid #233b74;
+    border-radius: 6px;
+    background: white;
+    color: #233b74;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .study-home .study-home__link:hover {
+        background: #edf1fa;
+    }
+
+.study-home .study-home__link--primary {
+    background: #233b74;
+    color: white;
+}
+
+    .study-home .study-home__link--primary:hover {
+        background: #182b57;
+    }
+
+.study-home .study-home__link:focus-visible {
+    outline: 2px solid #4868ad;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .study-home__stats {
+        grid-template-columns: 1fr;
+    }
+}
