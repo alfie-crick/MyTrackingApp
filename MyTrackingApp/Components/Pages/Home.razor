@@ -36,20 +36,15 @@
 
             <div class="up-next__panel">
                 <h3>Build the study timer</h3>
-                <p>Estimated time: @nextTaskEstimate minutes</p>
+                <p>Estimated time: 75 minutes</p>
 
                 <div class="study-progress__heading">
                     <label for="next-task-progress">Task progress</label>
-                    <span>@(nextTaskPercent)%</span>
+                    <span>0%</span>
                 </div>
 
-                <progress id="next-task-progress"
-                          value="@nextTaskMinutesStudied"
-                          max="@nextTaskEstimate"></progress>
-
-                <p class="up-next__caption">
-                    @nextTaskMinutesStudied of @nextTaskEstimate minutes studied
-                </p>
+                <progress id="next-task-progress" value="0" max="75"></progress>
+                <p class="up-next__caption">0 of 75 minutes studied</p>
             </div>
         
         </div>
@@ -68,20 +63,15 @@
 
             <div class="up-next__panel">
                 <h3>Build the study timer</h3>
-                <p>Estimated time: @nextTaskEstimate minutes</p>
+                <p>Estimated time: 75 minutes</p>
 
                 <div class="study-progress__heading">
                     <label for="next-task-progress">Task progress</label>
-                    <span>@(nextTaskPercent)%</span>
+                    <span>0%</span>
                 </div>
 
-                <progress id="next-task-progress"
-                          value="@nextTaskMinutesStudied"
-                          max="@nextTaskEstimate"></progress>
-
-                <p class="up-next__caption">
-                    @nextTaskMinutesStudied of @nextTaskEstimate minutes studied
-                </p>
+                <progress id="next-task-progress" value="0" max="75"></progress>
+                <p class="up-next__caption">0 of 75 minutes studied</p>
             </div>
         </section>
 
@@ -91,8 +81,8 @@
 
                 <p>@TimerText</p>
 
-                <button type="button" class="btn btn-primary">
-                    Start/Pause
+                <button type="button" class="btn btn-primary" @onclick="ToggleTimer">
+                    @(stopwatch.IsRunning ? "Pause" : "Start")
                 </button>
 
             </div>

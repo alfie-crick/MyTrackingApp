@@ -1,22 +1,22 @@
-/* CSS for History component */
-.study-history {
-    max-width: 820px;
+/* CSS for Track component */
+.activity {
+    max-width: 900px;
     padding: 16px 0 32px;
     color: #1f2533;
 }
 
-.study-history h1 {
-    margin: 0 0 6px;
-    font-size: clamp(1.5rem, 3vw, 2rem);
-    font-weight: 600;
-}
+    .activity h1 {
+        margin: 0 0 6px;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: 650;
+    }
 
-.study-history header p {
-    margin: 0;
-    color: #565f70;
-}
+    .activity header p {
+        margin: 0;
+        color: #565f70;
+    }
 
-.study-history__table {
+.activity-history__table {
     margin-top: 24px;
     overflow-x: auto;
     border: 1px solid #dce1eb;
@@ -24,110 +24,71 @@
     background: #fff;
 }
 
-.study-history__table:focus-visible {
-    outline: 2px solid #4868ad;
-    outline-offset: 3px;
-}
+    .activity-history__table:focus-visible {
+        outline: 2px solid #4868ad;
+        outline-offset: 3px;
+    }
 
-.study-history table {
-    width: 100%;
-    min-width: 440px;
-    border-collapse: collapse;
-}
+    .activity-history__table table {
+        width: 100%;
+        min-width: 620px;
+        border-collapse: collapse;
+    }
 
-.study-history th,
-.study-history td {
-    padding: 12px 16px;
-    text-align: left;
-}
+    .activity-history__table th,
+    .activity-history__table td {
+        padding: 13px 16px;
+        text-align: left;
+        vertical-align: top;
+    }
 
-.study-history thead th {
-    background: #f6f7fb;
-    color: #454e62;
-    font-size: 0.9rem;
-}
+    .activity-history__table thead th {
+        background: #f6f7fb;
+        color: #454e62;
+        font-size: 0.9rem;
+    }
 
-.study-history tbody th,
-.study-history tbody td {
-    border-top: 1px solid #e7eaf0;
-}
+    .activity-history__table tbody tr {
+        border-top: 1px solid #e7eaf0;
+    }
 
-.study-history time {
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-}
+    .activity-history__table tbody th {
+        font-weight: 600;
+    }
 
-.study-history tr > :nth-child(n + 3) {
-    text-align: right;
-}
+    .activity-history__table time {
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+    }
 
-.study-history tbody td:last-child {
+    .activity-history__table tr > :nth-child(3),
+    .activity-history__table tr > :nth-child(4) {
+        text-align: right;
+    }
+
+    .activity-history__table tbody td:nth-child(4) {
+        color: #233b74;
+        font-weight: 600;
+    }
+
+    .activity-history__table tbody td:nth-child(5) {
+        color: #565f70;
+        overflow-wrap: anywhere;
+    }
+
+    .activity-history__table .activity-note {
+        margin: 0;
+        padding: 8px 12px;
+        border-left: 3px solid #4868ad;
+        border-radius: 4px;
+        background: #f6f7fb;
+        color: #454e62;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+.activity-note code {
     color: #233b74;
-    font-weight: 600;
-}
-.study-history {
-    max-width: 820px;
-    padding: 16px 0 32px;
-    color: #1f2533;
-}
-
-.study-history h1 {
-    margin: 0 0 6px;
-    font-size: clamp(1.5rem, 3vw, 2rem);
-    font-weight: 600;
-}
-
-.study-history header p {
-    margin: 0;
-    color: #565f70;
-}
-
-.study-history__table {
-    margin-top: 24px;
-    overflow-x: auto;
-    border: 1px solid #dce1eb;
-    border-radius: 10px;
-    background: #fff;
-}
-
-.study-history__table:focus-visible {
-    outline: 2px solid #4868ad;
-    outline-offset: 3px;
-}
-
-.study-history table {
-    width: 100%;
-    min-width: 440px;
-    border-collapse: collapse;
-}
-
-.study-history th,
-.study-history td {
-    padding: 12px 16px;
-    text-align: left;
-}
-
-.study-history thead th {
-    background: #f6f7fb;
-    color: #454e62;
-    font-size: 0.9rem;
-}
-
-.study-history tbody th,
-.study-history tbody td {
-    border-top: 1px solid #e7eaf0;
-}
-
-.study-history time {
-    white-space: nowrap;
-    font-variant-numeric: tabular-nums;
-}
-
-.study-history tr > :nth-child(n + 3) {
-    text-align: right;
-}
-
-.study-history tbody td:last-child {
-    color: #233b74;
-    font-weight: 200;
+    font-size: 0.95em;
 }

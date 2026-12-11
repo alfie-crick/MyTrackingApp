@@ -1,0 +1,65 @@
+/* CSS for Register component */
+.study-register {
+    --card-bg: #f6f7fb;
+    --card-border: #dce1eb;
+    --text: #1f2533;
+    --muted: #565f70;
+    --accent: #233b74;
+    width: 100%;
+    padding: 14px 0 24px;
+    color: var(--text);
+}
+
+
+
+.register-rows .form-details {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 20px;
+    border-radius: 12px;
+    color: var(--text)
+}
+
+.register-rows .form-history {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 20px;
+    border-radius: 12px;
+    color: var(--text)
+}
+
+    .register-rows .form-history .activity-history {
+        border-radius: 7px;
+        padding: 5px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid var(--card-border);
+        color: var(--text);
+        position:relative;
+    }
+
+        .register-rows .form-history .activity-history h1 {
+            font-size: 18px;
+            color: var(--text)
+        }
+
+.register-rows {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.history-title {
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.right {
+    position:absolute;
+    top: 20px;
+    right: 2px;
+}
+
+a{
+    text-decoration:none;
+}

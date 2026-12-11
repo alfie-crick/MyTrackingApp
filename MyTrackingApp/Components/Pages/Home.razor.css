@@ -232,3 +232,8 @@
         grid-template-columns: 1fr;
     }
 }
+
+.Timer-time .btn-primary:focus:not(:focus-visible) {
+    outline: none;
+    box-shadow: none;
+}

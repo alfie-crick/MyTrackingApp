@@ -1,59 +1,84 @@
 @page "/register"
 
-<section aria-labelledby="register-title">
+<section class="study-register" aria-labelledby="register-title">
     <header class="mb-4">
         <h1 id="register-title">Register activity</h1>
         <p>Log a completed study activity so you can review it in Study History.</p>
     </header>
-
-    <form>
-        <div class="mb-3">
-            <label for="activity-name" class="form-label">Activity name</label>
-            <input id="activity-name" name="activityName" type="text"
-                   class="form-control" placeholder="e.g. c# notes" required />
-        </div>
-
-        <fieldset class="mb-3">
-
-            <div class="row g-3">
-                <div class="col-sm-6">
-                    <label for="completed-date" class="form-label">Date</label>
-                    <input id="completed-date" name="completedDate" type="date"
-                           class="form-control" required />
+    <div class="register-rows">
+        <div class="form-details">
+            <form>
+                <div class="mb-3">
+                    <label for="activity-name" class="form-label">Activity name</label>
+                    <input id="activity-name" name="activityName" type="text"
+                           class="form-control" placeholder="e.g. c# notes" required />
                 </div>
 
-                <div class="col-sm-6">
-                    <label for="completed-time" class="form-label">Time</label>
-                    <input id="completed-time" name="completedTime" type="time"
-                           class="form-control" required />
+                <fieldset class="mb-3">
+
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label for="completed-date" class="form-label">Date</label>
+                            <input id="completed-date" name="completedDate" type="date"
+                                   class="form-control" required />
+                        </div>
+
+                        <div class="col-sm-6">
+                            <label for="completed-time" class="form-label">Time</label>
+                            <input id="completed-time" name="completedTime" type="time"
+                                   class="form-control" required />
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-sm-6">
+                        <label for="estimated-minutes" class="form-label">
+                            Estimated duration in minutes (optional)
+                        </label>
+                        <input id="estimated-minutes" name="estimatedMinutes" type="number"
+                               class="form-control" min="1" step="1" />
+                    </div>
+
+                    <div class="col-sm-6">
+                        <label for="actual-minutes" class="form-label">
+                            Actual duration in minutes
+                        </label>
+                        <input id="actual-minutes" name="actualMinutes" type="number"
+                               class="form-control" min="1" step="1" required />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="activity-notes" class="form-label">Notes (optional)</label>
+                    <textarea id="activity-notes" name="notes" class="form-control"
+                              rows="6" placeholder="What did you work on?"></textarea>
+                </div>
+
+                <button type="button" class="btn btn-primary">Save activity</button>
+            </form>
+        </div>
+
+        <div class="form-history">
+
+            <h1 class="history-title">Activity History</h1>
+
+            <div class="activity-history">
+                <h1>C# Notes</h1>
+                <div class="history-time">
+                    <p>9 Dec 2026 <span class="right">25 min</span></p>
                 </div>
             </div>
-        </fieldset>
 
-        <div class="row g-3 mb-3">
-            <div class="col-sm-6">
-                <label for="estimated-minutes" class="form-label">
-                    Estimated duration in minutes (optional)
-                </label>
-                <input id="estimated-minutes" name="estimatedMinutes" type="number"
-                       class="form-control" min="1" step="1" />
+            <div class="activity-history">
+                <h1>Learning Git</h1>
+                <div class="history-time">
+                    <p>8 Dec 2026 <span class="right">40 min</span></p>
+                </div>
             </div>
 
-            <div class="col-sm-6">
-                <label for="actual-minutes" class="form-label">
-                    Actual duration in minutes
-                </label>
-                <input id="actual-minutes" name="actualMinutes" type="number"
-                       class="form-control" min="1" step="1" required />
-            </div>
-        </div>
+            <a href="/track">View history</a>
 
-        <div class="mb-3">
-            <label for="activity-notes" class="form-label">Notes (optional)</label>
-            <textarea id="activity-notes" name="notes" class="form-control"
-                      rows="6" placeholder="What did you work on?"></textarea>
         </div>
-
-        <button type="button" class="btn btn-primary">Save activity</button>
-    </form>
+    </div>
 </section>

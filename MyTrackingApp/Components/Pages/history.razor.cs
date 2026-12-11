@@ -2,7 +2,7 @@ using System;
 
 namespace MyTrackingApp.Components.Pages;
 
-public partial class Track
+public partial class History
 {
     private readonly Activity[] activities =
     {
