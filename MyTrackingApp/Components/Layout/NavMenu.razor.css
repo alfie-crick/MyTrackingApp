@@ -103,3 +103,7 @@
         overflow-y: auto;
     }
 }
+
+img {
+    margin-right: 10px;
+}

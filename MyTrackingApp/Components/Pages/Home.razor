@@ -18,12 +18,178 @@
         </div>
     </dl>
 
-    <div class="study-home__actions">
-        <a class="study-home__link study-home__link--primary" href="/register">
-            Register activity
-        </a>
-        <a class="study-home__link" href="/track">
-            Activity history
-        </a>
+    <h1 class="taskTitle">Tasks</h1>
+
+    <div class="study-task-row">
+        <div class="current-task">
+       
+            <h1>Current Task</h1>
+
+            <label for="current-task-select" class="form-label">Choose a task</label>
+
+            <select id="current-task-select" class="form-select">
+                <option value="">Select a task</option>
+                <option value="csharp">Review C# notes</option>
+                <option value="sql">Practise SQL joins</option>
+                <option value="timer">Build the study timer</option>
+            </select>
+
+            <div class="up-next__panel">
+                <h3>Build the study timer</h3>
+                <p>Estimated time: @nextTaskEstimate minutes</p>
+
+                <div class="study-progress__heading">
+                    <label for="next-task-progress">Task progress</label>
+                    <span>@(nextTaskPercent)%</span>
+                </div>
+
+                <progress id="next-task-progress"
+                          value="@nextTaskMinutesStudied"
+                          max="@nextTaskEstimate"></progress>
+
+                <p class="up-next__caption">
+                    @nextTaskMinutesStudied of @nextTaskEstimate minutes studied
+                </p>
+            </div>
+        
+        </div>
+
+        <section class="up-next" aria-labelledby="next-task-title">
+            <h2 id="next-task-title">Next Task</h2>
+
+            <label for="current-task-select" class="form-label">Choose a task</label>
+
+            <select id="current-task-select" class="form-select">
+                <option value="">Select a task</option>
+                <option value="csharp">Review C# notes</option>
+                <option value="sql">Practise SQL joins</option>
+                <option value="timer">Build the study timer</option>
+            </select>
+
+            <div class="up-next__panel">
+                <h3>Build the study timer</h3>
+                <p>Estimated time: @nextTaskEstimate minutes</p>
+
+                <div class="study-progress__heading">
+                    <label for="next-task-progress">Task progress</label>
+                    <span>@(nextTaskPercent)%</span>
+                </div>
+
+                <progress id="next-task-progress"
+                          value="@nextTaskMinutesStudied"
+                          max="@nextTaskEstimate"></progress>
+
+                <p class="up-next__caption">
+                    @nextTaskMinutesStudied of @nextTaskEstimate minutes studied
+                </p>
+            </div>
+        </section>
+
+        <div class="Timer-card">
+            <div class="Timer-time">
+                <h1 aria-labelledby="study-home-title">Study Timer</h1>
+
+                <p>@TimerText</p>
+
+                <button type="button" class="btn btn-primary">
+                    Start/Pause
+                </button>
+
+            </div>
+        </div>
     </div>
+
+    
+
+    <div class="study-progress">
+        <h1>Study progress</h1>
+
+        <div class="study-progress__cards">
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="daily-study-progress">Daily study goal</label>
+                    <span>75%</span>
+                </div>
+
+                <progress id="daily-study-progress" value="45" max="60">
+                    45 of 60 minutes
+                </progress>
+
+                <p>45 of 60 minutes studied</p>
+            </div>
+
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="weekly-study-progress">Weekly study goal</label>
+                    <span>29%</span>
+                </div>
+
+                <progress id="weekly-study-progress" value="90" max="420">
+                    90 of 420 minutes
+                </progress>
+
+                <p>90 of 420 minutes studied</p>
+            </div>
+
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="overall-study-progress">Monthly study goal</label>
+                    <span>29%</span>
+                </div>
+
+                <progress id="weekly-study-progress" value="487" max="1680">
+                    487 of 1680 minutes
+                </progress>
+
+                <p>487 of 1680 minutes studied</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="study-progress">
+
+        <div class="study-progress__cards">
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="daily-study-progress">6 Months study goal</label>
+                    <span>12%</span>
+                </div>
+
+                <progress id="daily-study-progress" value="1209" max="10080">
+                    1209 of 10080 minutes
+                </progress>
+
+                <p>1209 of 10080 minutes studied</p>
+            </div>
+
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="weekly-study-progress">yearly study goal</label>
+                    <span>16%</span>
+                </div>
+
+                <progress id="weekly-study-progress" value="3560" max="20160">
+                    3560 of 20160 minutes
+                </progress>
+
+                <p>3560 of 20160 minutes studied</p>
+            </div>
+
+            <div class="study-progress__card">
+                <div class="study-progress__heading">
+                    <label for="overall-study-progress">Overall study goal</label>
+                    <span>23%</span>
+                </div>
+
+                <progress id="weekly-study-progress" value="13910" max="60480">
+                    13910 of 60480 minutes
+                </progress>
+
+                <p>13910 of 60480 minutes studied</p>
+            </div>
+        </div>
+    </div>
+    
+
+    
 </section>

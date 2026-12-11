@@ -15,18 +15,17 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td>Review C# notes</td>
-                    <td><time datetime="PT25M">25 min</time></td>
-                </tr>
-                <tr>
-                    <td>Practise SQL joins</td>
-                    <td><time datetime="PT40M">40 min</time></td>
-                </tr>
-                <tr>
-                    <td>Build the study timer</td>
-                    <td><time datetime="PT1H15M">1 hr 15 min</time></td>
-                </tr>
+                @foreach (var task in tasks)
+                {
+                    <tr>
+                        <th scope="row">@task.Name</th>
+                        <td>
+                            <time datetime="@($"PT{task.EstimatedMinutes}M")">
+                                @task.EstimatedMinutes
+                            </time>
+                        </td>
+                    </tr>
+                }
             </tbody>
         </table>
     </div>

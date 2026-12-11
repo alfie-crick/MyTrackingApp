@@ -1,4 +1,6 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using Microsoft.Extensions.FileProviders;
+using Microsoft.Extensions.Logging;
+
 
 namespace MyTrackingApp
 {
@@ -20,8 +22,10 @@ namespace MyTrackingApp
     		builder.Services.AddBlazorWebViewDeveloperTools();
     		builder.Logging.AddDebug();
 #endif
+            
 
             return builder.Build();
+
         }
     }
 }

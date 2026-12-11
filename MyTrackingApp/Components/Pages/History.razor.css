@@ -8,7 +8,7 @@
 .study-history h1 {
     margin: 0 0 6px;
     font-size: clamp(1.5rem, 3vw, 2rem);
-    font-weight: 650;
+    font-weight: 600;
 }
 
 .study-history header p {
@@ -74,7 +74,7 @@
 .study-history h1 {
     margin: 0 0 6px;
     font-size: clamp(1.5rem, 3vw, 2rem);
-    font-weight: 650;
+    font-weight: 600;
 }
 
 .study-history header p {
@@ -129,5 +129,5 @@
 
 .study-history tbody td:last-child {
     color: #233b74;
-    font-weight: 600;
+    font-weight: 200;
 }

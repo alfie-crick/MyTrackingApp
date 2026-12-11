@@ -1,84 +1,233 @@
-/* CSS for Home component */
 .study-home {
-    max-width: 760px;
-    padding: 16px 0 32px;
-    color: #1f2533;
+    --card-bg: #f6f7fb;
+    --card-border: #dce1eb;
+    --text: #1f2533;
+    --muted: #565f70;
+    --accent: #233b74;
+    width: 100%;
+    padding: 14px 0 24px;
+    color: var(--text);
 }
 
-    .study-home h1 {
-        margin: 0 0 6px;
-        font-size: clamp(1.5rem, 3vw, 2rem);
-        font-weight: 650;
+    .study-home > header {
+        margin-bottom: 20px;
     }
 
-    .study-home header p {
-        margin: 0;
-        color: #565f70;
-    }
+        .study-home > header h1 {
+            margin: 0 0 6px;
+            font-size: clamp(1.65rem, 2.5vw, 2rem);
+            font-weight: 700;
+        }
 
+        .study-home > header p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+/* Summary cards */
 .study-home__stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
-    margin: 24px 0;
+    margin: 0 0 20px;
 }
 
-.study-home__stat {
-    padding: 16px 18px;
-    border: 1px solid #dce1eb;
-    border-radius: 10px;
-    background: #f6f7fb;
+.study-home__stat,
+.current-task,
+.up-next,
+.Timer-card,
+.study-progress__card {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    background: var(--card-bg);
 }
 
     .study-home__stat dt {
-        margin-bottom: 6px;
-        color: #565f70;
-        font-size: 0.9rem;
+        margin: 0 0 4px;
+        color: var(--muted);
         font-weight: 500;
     }
 
     .study-home__stat dd {
         margin: 0;
-        font-size: 1.5rem;
-        font-weight: 650;
+        font-size: 1.45rem;
+        font-weight: 700;
         font-variant-numeric: tabular-nums;
     }
 
-.study-home__actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+/* Tasks and timer */
+.study-home > .taskTitle,
+.study-progress > h1 {
+    margin: 0 0 12px;
+    font-size: 1.4rem;
+    font-weight: 700;
 }
 
-.study-home .study-home__link {
-    padding: 9px 14px;
-    border: 1px solid #233b74;
-    border-radius: 6px;
-    background: white;
-    color: #233b74;
-    font-weight: 600;
-    text-decoration: none;
+.study-task-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
 }
 
-    .study-home .study-home__link:hover {
-        background: #edf1fa;
+.current-task,
+.up-next {
+    display: grid;
+    grid-template-rows: auto auto auto 1fr;
+    gap: 8px;
+}
+
+    .current-task > h1,
+    .up-next > h2 {
+        margin: 0 0 4px;
+        font-size: 1.1rem;
+        font-weight: 650;
+        text-align: center;
     }
 
-.study-home .study-home__link--primary {
-    background: #233b74;
-    color: white;
+    .current-task > .form-label,
+    .up-next > .form-label {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+    }
+
+    .current-task > .form-select,
+    .up-next > .form-select {
+        margin: 0 0 4px;
+        border-color: var(--card-border);
+        border-radius: 8px;
+        color: var(--text);
+    }
+
+.up-next__panel,
+.Timer-time {
+    min-width: 0;
+    padding: 16px;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    background: #fff;
 }
 
-    .study-home .study-home__link--primary:hover {
+    .up-next__panel h3 {
+        margin: 0 0 4px;
+        color: var(--accent);
+        font-size: 1.15rem;
+        font-weight: 700;
+    }
+
+    .up-next__panel p {
+        margin: 0 0 12px;
+        color: var(--muted);
+        font-size: 0.95rem;
+    }
+
+/* The grid stretches the white panel inside the outer timer card. */
+.Timer-card {
+    display: grid;
+    grid-column: 1 / -1;
+    padding: 10px;
+}
+
+    .Timer-card .Timer-time {
+        display: flex;
+        min-height: 200px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        text-align: center;
+    }
+
+.Timer-time h1 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 650;
+}
+
+.Timer-time p {
+    margin: 0;
+    color: var(--accent);
+    font-size: clamp(2.8rem, 5vw, 4.25rem);
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.Timer-time .btn-primary {
+    min-width: 130px;
+    padding: 9px 16px;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+}
+
+    .Timer-time .btn-primary:hover {
         background: #182b57;
     }
 
-.study-home .study-home__link:focus-visible {
-    outline: 2px solid #4868ad;
-    outline-offset: 3px;
+    .Timer-time .btn-primary:focus-visible {
+        outline: 2px solid #4868ad;
+        outline-offset: 3px;
+    }
+
+/* Task and study progress */
+.study-progress__cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top:20px;
 }
 
-@media (max-width: 480px) {
+.study-progress__heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+    .study-progress__heading span {
+        color: var(--accent);
+        font-variant-numeric: tabular-nums;
+    }
+
+.study-home progress {
+    display: block;
+    width: 100%;
+    height: 14px;
+    accent-color: var(--accent);
+}
+
+.up-next__panel .up-next__caption,
+.study-progress__card p {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+@media (min-width: 1050px) {
+    .study-task-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .Timer-card {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 640px) {
+    .study-task-row,
+    .study-progress__cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
     .study-home__stats {
         grid-template-columns: 1fr;
     }
