@@ -60,10 +60,6 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Content Include="Image\cog.png" />
-    </ItemGroup>
-
-    <ItemGroup>
         <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="6.0.1" />
         <PackageReference Include="Microsoft.Extensions.FileProviders.Physical" Version="11.0.1" />
         <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
@@ -72,7 +68,11 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Image\" />
+      <Folder Include="wwwroot\Image\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="wwwroot\Image\cog.png" />
     </ItemGroup>
 
 </Project>

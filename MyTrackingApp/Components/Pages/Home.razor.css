@@ -24,7 +24,6 @@
             color: var(--muted);
         }
 
-/* Summary cards */
 .study-home__stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -57,7 +56,7 @@
         font-variant-numeric: tabular-nums;
     }
 
-/* Tasks and timer */
+
 .study-home > .taskTitle,
 .study-progress > h1 {
     margin: 0 0 12px;
@@ -124,7 +123,7 @@
         font-size: 0.95rem;
     }
 
-/* The grid stretches the white panel inside the outer timer card. */
+
 .Timer-card {
     display: grid;
     grid-column: 1 / -1;
@@ -175,7 +174,7 @@
         outline-offset: 3px;
     }
 
-/* Task and study progress */
+
 .study-progress__cards {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

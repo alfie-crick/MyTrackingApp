@@ -1,0 +1,42 @@
+@page "/profile"
+
+<section class="study-profile" aria-labelledby="profile-title">
+
+    <header class="mb-4">
+        <h1 id="profile">Profile</h1>
+        <p>Edit your profile so others can see imfomation about you.</p>
+    </header>
+
+    <div class="profile-rows">
+
+        <div class="profile-details">
+            <h1 class="profile-details-title">Profile Details</h1>
+            <img src="~/Image/User-profile.png" alt="Profile Picture" class="profile-pic" />
+            <h2 class="name">Alfie</h2>
+            <button class="button">Change Photo</button>
+
+            <label class="name">Display name</label>
+            <input type="text" class="input" id="name" placeholder="Enter your profile name"/>
+
+            <label class="subject">Main Subject</label>
+            <input type="text" class="input" id="subject" placeholder="Enter your main subject" />
+
+            <button class="button-save" id="submit">Save changes</button>
+
+        </div>
+
+        <div class="profile-goal">
+            <h2>Study Goal</h2>
+            <p>Set your daily study target.</p>
+
+            <label class="daily-goal">Daily study goal</label>
+            <input type="text" class="input" id="Daily" placeholder="Enter your daily goal" />
+
+            <label class="weekly-goal">Weekly study goal</label>
+            <input type="text" class="input" id="Weekly" placeholder="Enter your weekly goal" />
+        </div>
+
+    </div>
+
+    
+</section>

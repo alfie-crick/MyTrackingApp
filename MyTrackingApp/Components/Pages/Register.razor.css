@@ -10,7 +10,11 @@
     color: var(--text);
 }
 
-
+header h1{
+    margin: 0 0 6px;
+    font-size: clamp(1.65rem, 2.5vw, 2rem);
+    font-weight: 700;
+}
 
 .register-rows .form-details {
     background: var(--card-bg);

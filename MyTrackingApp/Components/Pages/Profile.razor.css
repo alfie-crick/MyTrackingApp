@@ -1,0 +1,146 @@
+/* CSS for Profile component */
+.study-profile {
+    --card-bg: #f6f7fb;
+    --card-border: #dce1eb;
+    --text: #1f2533;
+    --muted: #565f70;
+    --accent: #233b74;
+    width: 100%;
+    padding: 14px 0 24px;
+    color: var(--text);
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.65rem, 2.5vw, 2rem);
+    font-weight: 700;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.profile-rows {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+    align-items: start;
+}
+
+.profile-details,
+.profile-goal {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 24px;
+    border-radius: 12px;
+    color: var(--text);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.03);
+    height:450px;
+}
+
+.profile-details-title {
+    font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--card-border);
+}
+
+.profile-pic {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--card-border);
+    background: #e0e6f2;
+    float: left;
+    margin-right: 18px;
+    margin-bottom: 20px;
+}
+
+h2.name {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+.button {
+    background: #fff;
+    color: var(--accent);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+    .button:hover {
+        background: var(--accent);
+        color: white;
+    }
+
+.profile-details label {
+    display: block;
+    clear: both;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 20px 0 8px;
+}
+
+.input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    border-radius: 8px;
+    padding: 12px 14px;
+    border: 1px solid var(--card-border);
+    background: white;
+    color: var(--text);
+    font-size: 14px;
+    transition: 0.2s ease;
+    margin-bottom:20px;
+}
+
+    .input::placeholder {
+        color: var(--muted);
+    }
+
+    .input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px rgba(35, 59, 116, 0.1);
+    }
+
+@media (max-width: 768px) {
+    .profile-rows {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-details,
+    .profile-goal {
+        padding: 16px;
+    }
+}
+
+.button-save {
+    background: var(--accent);
+    padding: 8px 16px;
+    color: #fff;
+    border: 1px solid var(--card-border);
+    border-radius: 5px;
+    font-weight: 500;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 2px;
+}
+
+    .button-save:hover {
+        background: #fff;
+        color: var(--text);
+        transition: color, background 200ms ease-in-out;
+    }
+

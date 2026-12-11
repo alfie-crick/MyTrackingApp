@@ -1,0 +1,199 @@
+@page "/settings"
+
+<main class="study-settings">
+
+    <header class="settings-header">
+        <h1>Settings</h1>
+        <p>Manage your account, study preferences and app behaviour.</p>
+    </header>
+
+
+    <section class="settings-card">
+
+        <h2>General</h2>
+        <p>Update your account details and core preferences.</p>
+
+        <div class="settings-row">
+
+            <div class="form-group">
+                <label for="display-name">Display name</label>
+                <input type="text" id="display-name"
+                       placeholder="Enter your display name"
+                       value="Alfie">
+            </div>
+
+            <div class="form-group">
+                <label for="main-subject">Main subject</label>
+
+                <select id="main-subject">
+                    <option>C#</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+        </div>
+
+    </section>
+
+  
+    <section class="settings-card">
+
+        <h2>Notifications</h2>
+        <p>Choose which updates you'd like to receive.</p>
+
+        <div class="setting-item">
+
+            <div class="setting-description">
+                <h3>Study reminders</h3>
+                <p>Get reminded to study at your chosen times.</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="study-reminders"
+                       aria-label="Study reminders" checked>
+                <span class="slider"></span>
+            </label>
+
+        </div>
+
+        <div class="setting-item">
+
+            <div class="setting-description">
+                <h3>Progress updates</h3>
+                <p>Receive a weekly summary of your study progress.</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="progress-updates"
+                       aria-label="Progress updates" checked>
+                <span class="slider"></span>
+            </label>
+
+        </div>
+
+    </section>
+
+ 
+    <section class="settings-card">
+
+        <h2>Appearance</h2>
+        <p>Customise the look and feel of the app.</p>
+
+        <div class="theme-options">
+
+            <label class="theme-option">
+
+                <div class="theme-description">
+                    <h3>Light</h3>
+                    <p>Use the light theme (default).</p>
+                </div>
+
+                <input type="radio" name="theme"
+                       value="light" checked>
+
+            </label>
+
+            <label class="theme-option">
+
+                <div class="theme-description">
+                    <h3>Dark</h3>
+                    <p>Use a dark theme.</p>
+                </div>
+
+                <input type="radio" name="theme"
+                       value="dark">
+
+            </label>
+
+        </div>
+
+    </section>
+
+ 
+    <section class="settings-card">
+
+        <h2>Study Timer</h2>
+        <p>Adjust your default timer settings.</p>
+
+        <div class="timer-settings">
+
+            <div class="form-group">
+
+                <label for="study-duration">
+                    Default study duration
+                </label>
+
+                <div class="input-unit">
+                    <input type="number" id="study-duration"
+                           value="75" min="1">
+                    <span>minutes</span>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="break-duration">
+                    Default break duration
+                </label>
+
+                <div class="input-unit">
+                    <input type="number" id="break-duration"
+                           value="15" min="1">
+                    <span>minutes</span>
+                </div>
+
+            </div>
+
+            <div class="setting-item">
+
+                <div class="setting-description">
+                    <h3>Auto-start breaks</h3>
+                    <p>Automatically start a break when a study session ends.</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="auto-start"
+                           aria-label="Auto-start breaks" checked>
+                    <span class="slider"></span>
+                </label>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+    <section class="settings-card">
+
+        <h2>Privacy &amp; Data</h2>
+        <p>Manage your study data and account.</p>
+
+        <div class="settings-actions">
+
+            <button type="button" class="btn-secondary"
+                    id="export-data">
+                Download study data
+            </button>
+
+            <button type="button" class="btn-danger"
+                    id="clear-history">
+                Clear study data
+            </button>
+
+        </div>
+
+    </section>
+
+    
+    <div class="settings-footer">
+
+        <button type="button" class="btn-primary"
+                id="save-settings">
+            Save changes
+        </button>
+
+    </div>
+
+</main>
